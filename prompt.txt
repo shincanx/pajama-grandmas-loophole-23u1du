@@ -1,0 +1,5 @@
+Write a program that writes one line of text: the funniest excuse for wearing pajamas all day.
+
+- Your program writes exactly one line of text (1 to 200 characters) to /output/entry.txt.
+- Keep it simple, original and funny. That is all.
+- One entry per program run. Entry is free.
