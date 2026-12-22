@@ -6,7 +6,7 @@
 
 Grandma's Loophole — a one-line excuse for wearing pajamas all day, built for the make.fun bounty "The Funniest One-Line Excuse for Wearing Pajamas All Day": https://make.fun/c/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-baee6a76
 
-Bounty: [The Funniest One-Line Excuse for Wearing Pajamas All Day on make.fun](https://make.fun/c/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-baee6a76)
+Bounty: [The Funniest One-Line Excuse for Wearing Pajamas All Day on make.fun](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-baee6a76)
 
 ## Run it
 
